@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta VII | Noches Blancas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        150deg,
+        #101b2a,
+        #26394a,
+        #526273
+    );
+    color: #eee9df;
+    font-family: 'Cormorant Garamond', serif;
+    padding: 30px 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.snow {
+    position: fixed;
+    top: -10px;
+    color: rgba(255,255,255,0.7);
+    animation: fall linear infinite;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    background: rgba(15, 25, 37, 0.78);
+    border: 1px solid rgba(230,230,230,0.18);
+    padding: 45px 35px;
+    border-radius: 5px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+    position: relative;
+    z-index: 2;
+}
+
+.top {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.number {
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #b6c6d4;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 8vw, 53px);
+    font-weight: 500;
+    margin-top: 15px;
+    color: #f2eee8;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #c3d0dc;
+    font-size: 19px;
+    margin-top: 12px;
+}
+
+.line {
+    width: 65px;
+    height: 1px;
+    background: #b6c6d4;
+    margin: 25px auto;
+}
+
+.letter {
+    font-size: 22px;
+    line-height: 1.8;
+    text-align: justify;
+    white-space: pre-line;
+}
+
+.final {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 25px;
+    font-style: italic;
+    color: #e6d9d2;
+}
+
+.heart {
+    font-size: 25px;
+    margin-top: 12px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: #aab8c6;
+}
+
+@media(max-width: 500px) {
+    .container {
+        padding: 35px 22px;
+    }
+
+    .letter {
+        font-size: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top">
+        <div class="number">Carta VII</div>
+        <h1>Noches Blancas</h1>
+        <div class="subtitle">
+            Una Navidad, una niebla y alguien a quien amar.
+        </div>
+        <div class="line"></div>
+    </div>
+
+    <div class="letter">
+Está Navidad será muy bonita, porque la podré ver con los ojos de un niño, sentirla como un joven y vivirla como un chico alegre de amor, está Navidad será casi perfecta, estas noches, con la niebla blanca sobre los techos de Lima, será algo que no olvide, la sensación de saber que tienes a alguien que amar incluso después de que acaben las fechas más agitadas del año, pues estar a tu lado es tener una fogata y un techo que me protejan del frío en estas noches blancas.
+
+La neblina anuncia que la Navidad está a la vuelta de la esquina.
+
+Y temo su llegada pero siempre que te pienso es tener una luz en las cuevas más oscuras, esa puerta en el pasillo sin fin.
+
+Solo sé que tú eres mi solución.
+    </div>
+
+    <div class="final">
+        Te amo, Dafne.
+        <div class="heart">❤️</div>
+    </div>
+
+    <div class="footer">
+        CON CARIÑO · JHORDAN
+    </div>
+
+</div>
+
+<script>
+for (let i = 0; i < 35; i++) {
+    const snow = document.createElement("div");
+    snow.className = "snow";
+    snow.textContent = "❄";
+
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.fontSize = (Math.random() * 10 + 8) + "px";
+    snow.style.animationDuration = (Math.random() * 8 + 7) + "s";
+    snow.style.animationDelay = Math.random() * 8 + "s";
+
+    document.body.appendChild(snow);
+}
+</script>
+
+</body>
+</html>
